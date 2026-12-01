@@ -1,0 +1,6 @@
+[project]
+name = "Styx"
+version = "0.1.0"
+description = "Metadata server for the Erebus ecosystem"
+requires-python = ">=3.14"
+dependencies = ["fastapi"]
